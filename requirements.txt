@@ -1,0 +1,13 @@
+# Bluetooth mouse (Windows only)
+winrt-runtime; sys_platform == "win32"
+winrt-Windows.Foundation; sys_platform == "win32"
+winrt-Windows.Devices.Bluetooth; sys_platform == "win32"
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile; sys_platform == "win32"
+winrt-Windows.Storage.Streams; sys_platform == "win32"
+
+# Screen capture and lag tests
+mss
+numpy
+
+# Only for capture_test.py --source cam (a USB capture card or video device)
+# opencv-python
